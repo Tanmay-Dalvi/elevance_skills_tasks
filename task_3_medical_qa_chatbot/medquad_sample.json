@@ -1,0 +1,77 @@
+[
+    {
+        "question": "What is Glaucoma?",
+        "answer": "Glaucoma is a group of eye conditions that damage the optic nerve, the health of which is vital for good vision. This damage is often caused by an abnormally high pressure in your eye.",
+        "focus_area": "Glaucoma"
+    },
+    {
+        "question": "What are the symptoms of Glaucoma?",
+        "answer": "Symptoms include patchy blind spots in your side or central vision, frequently in both eyes, and tunnel vision in advanced stages. Acute angle-closure glaucoma symptoms include severe headache, eye pain, nausea, and blurred vision.",
+        "focus_area": "Glaucoma"
+    },
+    {
+        "question": "How is Glaucoma treated?",
+        "answer": "Treatment options include eye drops, oral medications, laser treatment, surgery, or a combination of these. The goal is to lower eye pressure to prevent further optic nerve damage.",
+        "focus_area": "Glaucoma"
+    },
+    {
+        "question": "What is Diabetes?",
+        "answer": "Diabetes is a chronic (long-lasting) health condition that affects how your body turns food into energy. Most of the food you eat is broken down into sugar (also called glucose) and released into your bloodstream.",
+        "focus_area": "Diabetes"
+    },
+    {
+        "question": "What are the symptoms of Diabetes?",
+        "answer": "Common symptoms include urinating often (especially at night), being very thirsty, losing weight without trying, being very hungry, having blurry vision, and feeling very tired.",
+        "focus_area": "Diabetes"
+    },
+    {
+        "question": "How is Diabetes treated?",
+        "answer": "Treatment depends on the type. Type 1 requires insulin. Type 2 can often be managed with lifestyle changes (diet/exercise), oral medications, or insulin. Monitoring blood sugar is key.",
+        "focus_area": "Diabetes"
+    },
+    {
+        "question": "What is Hypertension?",
+        "answer": "Hypertension, also known as high blood pressure, is a condition in which the force of the blood against the artery walls is too high. Usually, hypertension is defined as blood pressure above 140/90.",
+        "focus_area": "Hypertension"
+    },
+    {
+        "question": "What are the symptoms of Hypertension?",
+        "answer": "Most people with high blood pressure have no symptoms, even if blood pressure readings reach dangerously high levels. Some may have headaches, shortness of breath, or nosebleeds.",
+        "focus_area": "Hypertension"
+    },
+    {
+        "question": "What is Asthma?",
+        "answer": "Asthma is a condition in which your airways narrow and swell and may produce extra mucus. This can make breathing difficult and trigger coughing, a whistling sound (wheezing) when you breathe out and shortness of breath.",
+        "focus_area": "Asthma"
+    },
+    {
+        "question": "What are the symptoms of Asthma?",
+        "answer": "Asthma symptoms vary from person to person. You may have infrequent asthma attacks, have symptoms only at certain times — such as when exercising — or have symptoms all the time.",
+        "focus_area": "Asthma"
+    },
+    {
+        "question": "What is Cancer?",
+        "answer": "Cancer refers to any one of a large number of diseases characterized by the development of abnormal cells that divide uncontrollably and have the ability to infiltrate and destroy normal body tissue.",
+        "focus_area": "Cancer"
+    },
+    {
+        "question": "What are the symptoms of Cancer?",
+        "answer": "Signs and symptoms depend on where the cancer is. General symptoms include fatigue, weight changes, skin changes, changes in bowel or bladder habits, persistent cough, or unexplained bleeding.",
+        "focus_area": "Cancer"
+    },
+    {
+        "question": "How is Cancer treated?",
+        "answer": "The most common treatments are surgery, chemotherapy, and radiation therapy. Other options include targeted therapy, immunotherapy, and bone marrow transplant.",
+        "focus_area": "Cancer"
+    },
+    {
+        "question": "What is Alzheimer's disease?",
+        "answer": "Alzheimer's disease is a progressive neurologic disorder that causes the brain to shrink (atrophy) and brain cells to die. It is the most common cause of dementia.",
+        "focus_area": "Alzheimer's"
+    },
+    {
+        "question": "What are the symptoms of Alzheimer's?",
+        "answer": "Memory loss is the key symptom. Early signs include forgetting recent events or conversations. As the disease progresses, memory impairment worsens and other symptoms develop.",
+        "focus_area": "Alzheimer's"
+    }
+]
