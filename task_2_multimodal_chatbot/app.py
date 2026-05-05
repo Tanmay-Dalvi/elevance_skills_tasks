@@ -42,7 +42,10 @@ def generate_with_retry(contents, max_retries=4, delay=4):
     raise Exception("Model unavailable after multiple retries. Please try again in a minute.")
 
 # --- UI SETUP ---
-st.set_page_config(page_title="Gemini Multimodal Chatbot", layout="centered", page_icon="🤖")
+st.set_page_config(page_title="Gemini Multimodal Chatbot", layout="wide", page_icon="🤖")
+
+from theme_setup import apply_modern_theme
+apply_modern_theme()
 
 st.title("🤖 Multimodal AI Chatbot")
 st.write("Welcome! I can chat with you and also 'see' images. Upload an image or just type a message below.")

@@ -11,70 +11,8 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Custom CSS for Premium Dark Mode Look
-st.markdown("""
-<style>
-    .stApp {
-        background-color: #0e1117;
-        color: #fafafa;
-    }
-    [data-testid="stSidebar"] {
-        background-color: #161b22;
-        border-right: 1px solid #30363d;
-    }
-    .qa-box {
-        padding: 25px;
-        border-radius: 15px;
-        background-color: #1c2128;
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-        margin-top: 20px;
-        border-left: 5px solid #58a6ff;
-        color: #adbac7;
-        line-height: 1.6;
-    }
-    .highlight-symptom {
-        background-color: #4b3b00;
-        color: #ffca28;
-        border-bottom: 2px solid #ffca28;
-        padding: 0 4px;
-        border-radius: 3px;
-        font-weight: bold;
-    }
-    .highlight-disease {
-        background-color: #0d2a4a;
-        color: #58a6ff;
-        border-bottom: 2px solid #58a6ff;
-        padding: 0 4px;
-        border-radius: 3px;
-        font-weight: bold;
-    }
-    .highlight-treatment {
-        background-color: #0b2e13;
-        color: #4cd964;
-        border-bottom: 2px solid #4cd964;
-        padding: 0 4px;
-        border-radius: 3px;
-        font-weight: bold;
-    }
-    h1, h2, h3 {
-        color: #58a6ff !important;
-    }
-    .stTextInput>div>div>input {
-        background-color: #0d1117 !important;
-        color: #c9d1d9 !important;
-        border: 1px solid #30363d !important;
-    }
-    .stButton>button {
-        background-color: #21262d;
-        color: #c9d1d9;
-        border: 1px solid #30363d;
-    }
-    .stButton>button:hover {
-        border-color: #8b949e;
-        color: #fafafa;
-    }
-</style>
-""", unsafe_allow_html=True)
+from theme_setup import apply_modern_theme
+apply_modern_theme()
 
 # Load Sample Dataset
 @st.cache_data
@@ -136,9 +74,9 @@ def main():
         st.header("Medical Knowledge")
         st.info("I am trained on a sample of the **MedQuAD** dataset (NIH).")
         st.markdown("### Color Legend:")
-        st.markdown("- 🟡 **Symptoms**")
-        st.markdown("- 🔵 **Diseases**")
-        st.markdown("- 🟢 **Treatments**")
+        st.markdown('<p><span class="highlight-symptom">Symptoms</span> (Yellow)</p>', unsafe_allow_html=True)
+        st.markdown('<p><span class="highlight-disease">Diseases</span> (Blue)</p>', unsafe_allow_html=True)
+        st.markdown('<p><span class="highlight-treatment">Treatments</span> (Green)</p>', unsafe_allow_html=True)
         st.markdown("---")
         st.caption("Disclaimer: This is for educational purposes and internship demo only.")
         

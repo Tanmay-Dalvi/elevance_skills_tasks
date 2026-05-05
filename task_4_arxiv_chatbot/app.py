@@ -7,26 +7,8 @@ from chatbot import ExpertChatbot
 
 st.set_page_config(page_title="Expert arXiv Chatbot", layout="wide", page_icon="🎓")
 
-# --- Custom CSS for clean UI ---
-st.markdown("""
-<style>
-    .paper-box {
-        background-color: #f8f9fa;
-        border-left: 4px solid #4a90e2;
-        padding: 15px;
-        margin-bottom: 10px;
-        border-radius: 5px;
-    }
-    .dark-mode .paper-box {
-        background-color: #212529;
-        border-left: 4px solid #4a90e2;
-    }
-    div.stButton > button:first-child {
-        width: 100%;
-        border-radius: 6px;
-    }
-</style>
-""", unsafe_allow_html=True)
+from theme_setup import apply_modern_theme
+apply_modern_theme()
 
 # --- Initialization ---
 @st.cache_resource
